@@ -20,10 +20,26 @@ This profile is mostly scratch repos, forks I've patched for my own use, and sid
 
 ## 💻 Tech Stack
 
-| | |
-|---|---|
-| **Languages** | ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E) ![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) ![Perl](https://img.shields.io/badge/Perl-39457E?style=flat-square&logo=perl&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-121011?style=flat-square&logo=gnu-bash&logoColor=white) |
-| **Frontend** | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-black?style=flat-square&logo=next.js&logoColor=white) ![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=flat-square&logo=vuedotjs&logoColor=4FC08D) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=flat-square&logo=node.js&logoColor=white) ![Yarn](https://img.shields.io/badge/Yarn-2C8EBB?style=flat-square&logo=yarn&logoColor=white) |
-| **Cloud & Infra** | ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=google-cloud&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazon-aws&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-0db7ed?style=flat-square&logo=docker&logoColor=white) ![Fastlane](https://img.shields.io/badge/Fastlane-82bd4e?style=flat-square&logo=fastlane&logoColor=black) |
-| **Data & Messaging** | ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white) ![Couchbase](https://img.shields.io/badge/Couchbase-EA2328?style=flat-square&logo=couchbase&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-4ea94b?style=flat-square&logo=mongodb&logoColor=white) ![Cassandra](https://img.shields.io/badge/Cassandra-1287B1?style=flat-square&logo=apache-cassandra&logoColor=white) ![Elasticsearch](https://img.shields.io/badge/Elasticsearch-0377CC?style=flat-square&logo=elasticsearch&logoColor=white) |
-| **CI/CD & Tools** | ![GitLab CI](https://img.shields.io/badge/GitLab_CI-181717?style=flat-square&logo=gitlab&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2671E5?style=flat-square&logo=githubactions&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white) ![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white) ![Cypress](https://img.shields.io/badge/Cypress-E5E5E5?style=flat-square&logo=cypress&logoColor=058a5e) ![Git](https://img.shields.io/badge/Git-F05033?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/GitLab-181717?style=flat-square&logo=gitlab&logoColor=white) ![Airbnb](https://img.shields.io/badge/Airbnb-FF5A5F?style=flat-square&logo=airbnb&logoColor=white) |
+**Languages**
+<br>
+<img src="https://skillicons.dev/icons?i=go,ts,rust,js,py,kotlin,perl,bash" />
+
+**Frontend**
+<br>
+<img src="https://skillicons.dev/icons?i=react,nextjs,vue,vite,nodejs,yarn" /><br>
+<sub>+ React Native</sub>
+
+**Cloud & Infra**
+<br>
+<img src="https://skillicons.dev/icons?i=kubernetes,gcp,aws,docker" /><br>
+<sub>+ Fastlane</sub>
+
+**Data & Messaging**
+<br>
+<img src="https://skillicons.dev/icons?i=rabbitmq,mongodb,cassandra,elasticsearch" /><br>
+<sub>+ Couchbase</sub>
+
+**CI/CD & Tools**
+<br>
+<img src="https://skillicons.dev/icons?i=gitlab,githubactions,jest,cypress,git,github" /><br>
+<sub>+ GitLab CI, Playwright, Airbnb style guide</sub>
