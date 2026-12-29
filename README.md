@@ -1,6 +1,6 @@
 # Hi, I'm Shepherd 👋
 
-I build and run cloud-native systems, backend and frontend both, with a soft spot for the unglamorous parts: pipelines, hardening, monitoring, the stuff that keeps a platform boring in a good way. Open source over closed, almost always.
+I design and run cloud-native infrastructure for platforms that handle sensitive data, security and compliance included, backend and frontend both. Earlier in my career that meant large-scale data platforms for the intelligence sector; these days it's enterprise governance software. A lot of that effort goes into the parts nobody notices until they break: pipelines, hardening, monitoring, the stuff that keeps a platform boring in a good way. I care a lot about scalability and clean, idiomatic architecture that actually scales, as opposed to a distributed monolith wearing a microservices costume. Open source over closed, almost always.
 
 ## 🎮 Hobbies
 
@@ -22,24 +22,24 @@ This profile is mostly scratch repos, forks I've patched for my own use, and sid
 
 **Languages**
 <br>
-<img src="https://skillicons.dev/icons?i=go,ts,rust,js,py,kotlin,perl,bash" />
+<img src="https://skillicons.dev/icons?i=go,ts,rust,js,py,kotlin,perl,bash" height="24" />
 
 **Frontend**
 <br>
-<img src="https://skillicons.dev/icons?i=react,nextjs,vue,vite,nodejs,yarn" /><br>
+<img src="https://skillicons.dev/icons?i=react,nextjs,vue,vite,nodejs,yarn" height="24" /><br>
 <sub>+ React Native</sub>
 
 **Cloud & Infra**
 <br>
-<img src="https://skillicons.dev/icons?i=kubernetes,gcp,aws,docker" /><br>
+<img src="https://skillicons.dev/icons?i=kubernetes,gcp,aws,docker" height="24" /><br>
 <sub>+ Fastlane</sub>
 
 **Data & Messaging**
 <br>
-<img src="https://skillicons.dev/icons?i=rabbitmq,mongodb,cassandra,elasticsearch" /><br>
+<img src="https://skillicons.dev/icons?i=rabbitmq,mongodb,cassandra,elasticsearch" height="24" /><br>
 <sub>+ Couchbase</sub>
 
 **CI/CD & Tools**
 <br>
-<img src="https://skillicons.dev/icons?i=gitlab,githubactions,jest,cypress,git,github" /><br>
+<img src="https://skillicons.dev/icons?i=gitlab,githubactions,jest,cypress,git,github" height="24" /><br>
 <sub>+ GitLab CI, Playwright, Airbnb style guide</sub>
