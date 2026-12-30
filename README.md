@@ -1,4 +1,4 @@
-# Hi, I'm Shepherd 👋
+# Hi, I'm BitFlock 👋
 
 I design and run cloud-native infrastructure for platforms that handle sensitive data, security and compliance included, backend and frontend both. Earlier in my career that meant large-scale data platforms for the intelligence sector; these days it's enterprise governance software. A lot of that effort goes into the parts nobody notices until they break: pipelines, hardening, monitoring, the stuff that keeps a platform boring in a good way. I care a lot about scalability and clean, idiomatic architecture that actually scales, as opposed to a distributed monolith wearing a microservices costume. Open source over closed, almost always.
 
