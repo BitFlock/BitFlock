@@ -12,7 +12,7 @@
 This profile is mostly scratch repos, forks I've patched for my own use, and side projects that may or may not go anywhere.
 
 ## 🌐 Socials
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/henning-schaefer-54a1584) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shepherd@nexusight.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/henning-schaefer-54a1584) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shepherd@bitflock.dev)
 
 ## 💻 Tech Stack
 
